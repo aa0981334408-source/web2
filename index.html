@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>螞蟻上樹 Mayi shang shu | 溫暖手作早餐</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-main">螞蟻上樹</span>
+                <span class="logo-sub">Mayi shang shu</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="切換選單">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links">
+                <a href="#story">品牌起源</a>
+                <a href="#menu">美味菜單</a>
+                <a href="#space">空間特色</a>
+                <a href="#info">營業與門市</a>
+            </nav>
+            <a href="#" class="btn btn-accent btn-sm btn-pickup-open">小螞蟻速取口 (外帶預訂)</a>
+        </div>
+    </header>
+
+    <div id="diningNotice" class="container"></div>
+
+    <section class="hero">
+        <div class="container hero-layout">
+            <div class="hero-content">
+                <span class="badge">廚藝質感 × 鄰里溫暖</span>
+                <h1>給每一個早起的小螞蟻，<br>最穩固豐盛的依靠。</h1>
+                <p>融合中式熱炒細節與當天現磨現做食材，告別加工醬料與組合肉，開啟元氣滿滿的一天。</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn btn-primary">瀏覽熱門菜單</a>
+                    <a href="#space" class="btn btn-outline">尋找樹洞充電席</a>
+                </div>
+            </div>
+            <div class="hero-image-wrap">
+                <img src="images/mayi_shang_shu_hero_food.png" alt="招牌香脆蛋餅與炒肉燥" class="hero-img">
+                <span class="img-caption">招牌香脆蛋餅 × 爆香炒肉燥</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="section">
+        <div class="container text-center">
+            <h2 class="section-title">品牌起源與堅持</h2>
+            <div class="story-grid">
+                <div class="story-card">
+                    <h3>創辦人的堅持</h3>
+                    <p>原本是一位對料理極度挑剔的中式熱炒廚師，因反感充斥生活的加工醬料與組合肉，將晚餐備受好評的自製炒肉燥與香脆蛋餅結合，開啟了這家店的契機。</p>
+                </div>
+                <div class="story-card">
+                    <h3>「螞蟻」與「樹」</h3>
+                    <p><strong>「螞蟻」</strong>代表勤勞早起的現代人與微小細緻的爆香調味；<strong>「樹」</strong>則是自家現磨豆漿與現烤麵包的穩固根基，現點現做提供真材實料。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">經典餐點與價格</h2>
+            <p class="section-subtitle text-center">接地氣的美味，價格親民實惠</p>
+            
+            <div class="menu-filters text-center">
+                <button class="filter-btn active" data-category="all">全部餐點</button>
+                <button class="filter-btn" data-category="mains">主食與蛋餅</button>
+                <button class="filter-btn" data-category="drinks">特調飲料/醬料</button>
+            </div>
+
+            <div class="menu-featured-banner">
+                <img src="images/mayi_shang_shu_condiment_noodles.png" alt="古早味炒麵與秘製蒜香麻辣醬" class="featured-img">
+                <div class="featured-text">
+                    <span class="badge badge-red">靈魂招牌</span>
+                    <h3>鑊氣炒麵 × 秘製蒜香麻辣醬</h3>
+                    <p>傳承中式熱炒大火鑊氣，搭配自家純手工爆香的蒜香麻辣醬，早晨一口喚醒味蕾！</p>
+                </div>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-info">
+                        <h3>香脆蛋餅 <span class="tag tag-hot">必點</span></h3>
+                        <p>現點現做，餅皮金黃酥脆，搭配特製爆香內餡</p>
+                    </div>
+                    <span class="menu-price">$45</span>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-info">
+                        <h3>古早味炒麵 <span class="tag tag-hot">人氣</span></h3>
+                        <p>傳承熱炒火候，鑊氣十足的招牌炒麵</p>
+                    </div>
+                    <span class="menu-price">$45</span>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-info">
+                        <h3>招牌鐵板麵</h3>
+                        <p>濃郁醬汁均勻包裹麵條，飽足感十足</p>
+                    </div>
+                    <span class="menu-price">$60</span>
+                </div>
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-info">
+                        <h3>特調紅茶</h3>
+                        <p>甘甜不澀，早晨最解膩的完美搭配</p>
+                    </div>
+                    <span class="menu-price">$20</span>
+                </div>
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-info">
+                        <h3>現磨香濃豆漿</h3>
+                        <p>每日清晨現磨，天然豆香無添加</p>
+                    </div>
+                    <span class="menu-price">$25</span>
+                </div>
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-info">
+                        <h3>秘製蒜香麻辣醬 (佐醬) <span class="tag tag-spicy">獨家</span></h3>
+                        <p>師傅特調爆香麻辣醬，沾蛋餅炒麵絕配</p>
+                    </div>
+                    <span class="menu-price">免費提供</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="space" class="section">
+        <div class="container">
+            <h2 class="section-title text-center">空間特色與友善設施</h2>
+            
+            <div class="space-hero-card">
+                <img src="images/mayi_shang_shu_treehole_seating.png" alt="靠窗樹洞區充電座與晨光座位" class="space-img">
+                <div class="space-hero-desc">
+                    <h3>靠窗「樹洞區」— 小螞蟻能量補給站</h3>
+                    <p>專為早起學生、自由工作者與上班族打造。配置單人高腳木質桌面、專屬 USB / Type-C 快速充電插座與免費 Wi-Fi，在晨光中享有獨立放鬆的充電時光。</p>
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🔌</div>
+                    <h3>靠窗樹洞區</h3>
+                    <p>6–8 席單人高腳座，配備充電插座與免費 Wi-Fi。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🪑</div>
+                    <h3>彈性方桌區</h3>
+                    <p>10–12 席（約 5–6 桌）雙人方桌，適合鄰里小聚與學生交流。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🌶️</div>
+                    <h3>螞蟻醬料庫</h3>
+                    <p>自助醬料區提供自家「秘製蒜香麻辣醬」與「甜辣醬」，備有兒童餐具。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🛍️</div>
+                    <h3>小螞蟻速取口</h3>
+                    <p>門口設置獨立外帶取餐窗口，方便上班族與外送員快速分流取餐。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="info" class="section bg-light">
+        <div class="container info-layout">
+            <div class="info-block">
+                <h2>用餐時間規範</h2>
+                <ul>
+                    <li><strong>平日尖峰（07:00 - 09:30）：</strong>內用限時 40-50 分鐘（無候位則不在此限），提升翻桌率。</li>
+                    <li><strong>假日與離峰（09:30 後 / 假日至 14:00）：</strong>內用限時 70 分鐘，營造放鬆悠閒慢活氛圍。</li>
+                    <li>設有半自助「餐盤回收區」與乾手指感應洗手台。</li>
+                </ul>
+            </div>
+            <div class="info-block card-primary">
+                <h2>門市聯絡與位置</h2>
+                <p><strong>地址：</strong>台中市西區美村路一段117巷18號</p>
+                <p><strong>電話：</strong>049829283</p>
+                
+                <a href="#info" class="btn btn-primary btn-block text-center map-nav-btn">
+                    🗺️ Google 地圖導航（台中市西區美村路一段117巷18號）
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 螞蟻上樹 Mayi shang shu. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div class="mobile-bottom-bar">
+        <a href="tel:049829283" class="btn btn-outline">📞 電話預訂</a>
+        <a href="#" class="btn btn-accent btn-pickup-open">🛍️ 小螞蟻速取口</a>
+    </div>
+
+    <div id="pickupModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="modal-close">&times;</span>
+            <h3>🛍️ 小螞蟻速取口 - 快速外帶預訂</h3>
+            <p>填寫取餐資訊，門口獨立窗口即拿即走！</p>
+            <form id="pickupForm">
+                <div class="form-group">
+                    <label for="pickupName">訂購人姓名/暱稱：</label>
+                    <input type="text" id="pickupName" placeholder="例如：陳小姐" required>
+                </div>
+                <div class="form-group">
+                    <label for="pickupTime">預計取餐時間：</label>
+                    <input type="time" id="pickupTime" min="07:00" max="13:30" required>
+                </div>
+                <div class="form-group">
+                    <label for="pickupItems">餐點備註/項目：</label>
+                    <textarea id="pickupItems" rows="3" placeholder="例如：香脆蛋餅x1 (加秘製麻辣醬)、特調紅茶x1" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-accent btn-block">確認送出預約</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
